@@ -1,0 +1,24 @@
+{
+  "name": "bot",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/karrarix/bot-#readme",
+  "bugs": {
+    "url": "https://github.com/karrarix/bot-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/karrarix/bot-.git"
+  },
+  "author": "karrar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
